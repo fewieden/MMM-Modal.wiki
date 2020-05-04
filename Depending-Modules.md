@@ -6,6 +6,6 @@ If you want to support your own MagicMirror² module with modal/dialog windows, 
 
 The following modules are depending on [MMM-Modal](https://github.com/fewieden/MMM-Modal) sorted by name (excluding `MMM-` prefix) ascending:
 
-| Module | Author | Description |
-| --- | --- | --- |
-|  |  |  |
+| Module | Author | Description | Screenshots |
+| --- | --- | --- | --- |
+| [MMM-Fuel](https://github.com/fewieden/MMM-Fuel) | [fewieden](https://github.com/fewieden) | Voice and map modals | [Gas station map](https://github.com/fewieden/MMM-Fuel/raw/master/.github/example3.png) |
