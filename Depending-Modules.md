@@ -9,3 +9,4 @@ The following modules are depending on [MMM-Modal](https://github.com/fewieden/M
 | Module | Author | Description | Screenshots |
 | --- | --- | --- | --- |
 | [MMM-Fuel](https://github.com/fewieden/MMM-Fuel) | [fewieden](https://github.com/fewieden) | Voice and map modals | [Gas station map](https://github.com/fewieden/MMM-Fuel/raw/master/.github/example3.png) |
+| [MMM-WiFiPassword](https://github.com/TeraTech/MMM-WiFiPassword) | [TeraTech](https://github.com/TeraTech) | WiFi password qr code modal | - |
