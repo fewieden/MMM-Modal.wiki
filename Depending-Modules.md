@@ -12,3 +12,4 @@ The following modules are depending on [MMM-Modal](https://github.com/fewieden/M
 | [MMM-WiFiPassword](https://github.com/TeraTech/MMM-WiFiPassword) | [TeraTech](https://github.com/TeraTech) | WiFi password qr code modal | - |
 | [MMM-Spotify](https://github.com/skuethe/MMM-Spotify) | [skuethe](https://github.com/skuethe) | Switch spotify account or device with a modal | - |
 | [MMM-ip](https://github.com/fewieden/MMM-ip) | [fewieden](https://github.com/fewieden) | List the ip's of your network interfaces. | [List of network interfaces](https://github.com/fewieden/MMM-ip/raw/master/.github/example2.jpg) |
+| [MMM-soccer](https://github.com/fewieden/MMM-soccer) | [fewieden](https://github.com/fewieden) | Display the full leage standings as a modal. | [Full league standings table](https://github.com/fewieden/MMM-soccer/raw/master/.github/modal.png) |
